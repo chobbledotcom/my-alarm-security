@@ -17,17 +17,17 @@ faqs:
   - question: Why choose us?
     answer: >-
       We have worked in the electronic security industry since 1998, installing,
-      maintaining, fault finding and upgrading burglar alarms and cctv systems.
+      maintaining, fault finding and upgrading burglar alarms and CCTV systems.
       There are very few systems that we haven't worked on before. We are a
       family run business and pride ourselves on our honesty, customer service
       and workmanship.
   - question: What brand of alarm system do you install?
     answer: >-
-      Our chosen brand of system to install is Pyronix. You can read about our
-      [burglar alarms and packages](/categories/burglar-alarms/) on the burglar
-      alarms page. We have been in the electronic security industry since 1999
-      so there is many makes or model of alarm system that we have not worked
-      on.
+      Our preferred brand of system to install is Pyronix. You can read about
+      our [burglar alarms and packages](/categories/burglar-alarms/) on the
+      burglar alarms page. We have worked in the electronic security industry
+      since 1998, so there are very few makes or model of alarm system that we
+      haven't worked on.
   - question: How much does a burglar alarm system cost?
     answer: >-
       Our burglar alarm systems start at £639.00, with the standard package -
