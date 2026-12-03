@@ -1,7 +1,7 @@
 ---
 title: "External Wireless Dualtech"
 date: 2021-01-15
-meta_title: "Burglar Alarm Company Orpington CCTV Company Orpington - MyAlarm Security"
+meta_title: Burglar Alarm Company Orpington CCTV Company Orpington
 meta_description: "For all of your home and business security. Burglar Alarm Servicing, Burglar Alarm Installation, Alarm Battery and CCTV in Orpington. Call 020 8302 4065"
 og_description: "Theft from outbuildings far from an Ebbsfleet house led us to pair four ColorVu cameras with external dualtech detectors and an app-triggered siren."
 permalink: "/blog/external-wireless-dualtech/"

@@ -3,8 +3,7 @@ title: Low battery on Menvier Alarm
 date: 2026-08-25
 subtitle: '"My alarm keeps beeping and I can’t get in touch with the guy who
   used to service it"'
-meta_title: My alarm keeps beeping and I can’t get in touch with the guy who
-  used to service it
+meta_title: "Menvier Alarm Keeps Beeping: Low Battery, West Wickham"
 meta_description: Menvier burglar alarm panel. Photo taken by MyAlarm Security
   Sidcup. 020 8302 4065.
 og_description: "If your alarm keeps beeping, it is usually telling you a battery needs changing. We photographed this Menvier panel on a job in West Wickham."

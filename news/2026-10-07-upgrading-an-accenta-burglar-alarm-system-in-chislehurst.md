@@ -2,10 +2,8 @@
 title: Upgrading an Accenta Burglar Alarm System in Chislehurst
 date: 2026-10-07
 subtitle: From an Old Accenta to a New Pyronix Burglar Alarm System
-meta_title: Upgrading an Old Burglar Alarm in Chislehurst. Accenta to Pyronix.
-meta_description: See how we replaced an ageing burglar alarm in Chislehurst
-  with a modern Pyronix smart alarm system, giving the homeowner app control,
-  instant alerts and greater peace of mind.
+meta_title: Upgrading Old Burglar Alarm in Chislehurst to Pyronix
+meta_description: See how we replaced an ageing burglar alarm in Chislehurst with a modern Pyronix smart system, giving the homeowner app control and instant alerts.
 gallery:
   - /images/pugh-upgrade-1.jpeg
   - /images/pugh-upgrade-2.jpeg

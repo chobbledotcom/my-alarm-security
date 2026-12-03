@@ -3,11 +3,8 @@ title: What's the Difference Between Alarm Sensors?
 date: 2026-09-09
 subtitle: Lets talk sensors... Movement sensors,  door contact or shock sensors.
   What ones do I need?
-meta_title: Lets talk sensors... Movement sensors,  door contact or shock
-  sensors. What ones do I need?
-meta_description: "What is the difference is between the various alarm system
-  sensors and which ones you should get.  A simple explanation of the three most
-  common types of alarm sensors and what they do. "
+meta_title: "Alarm Sensors Explained: Movement, Door Contact, Shock"
+meta_description: What is the difference between the various alarm sensors and which should you get? A simple explanation of the three most common types.
 og_description: "A plain explanation of the three common alarm sensors - PIRs, door contacts and shock sensors - and which combination suits your house and your pets."
 gallery:
   - /images/alarm-sensors-pirs-door-contacts-shock.jpeg

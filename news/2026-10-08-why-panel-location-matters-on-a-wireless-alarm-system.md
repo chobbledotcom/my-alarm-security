@@ -3,10 +3,7 @@ title: Why Panel Location Matters on a Wireless Alarm System
 date: 2026-10-08
 subtitle: Upgrade of a Texecom Alarm System
 meta_title: Wireless Alarm Poor Signal & Fault Problems
-meta_description: Experiencing wireless alarm faults or poor signal? Discover
-  how MyAlarm Security solved poor signal issues on a Texecom alarm system.
-  Based in Sidcup and serving Bexley, Orpington, Bromley, Greenwich, Dartford
-  and surrounding areas.
+meta_description: Wireless alarm faults or poor signal? See how we solved poor signal on a Texecom system, serving Sidcup, Bexley, Orpington, Bromley and Dartford.
 og_description: MyAlarm Security. Professional Burglar Alarm & CCTV
   Installation. Bexley, Bromley, Orpington, Greenwich, Dartford.
 gallery:

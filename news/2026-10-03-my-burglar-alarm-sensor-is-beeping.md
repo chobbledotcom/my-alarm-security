@@ -2,11 +2,8 @@
 title: '"My Burglar Alarm Sensor Is Beeping"'
 date: 2026-10-03
 subtitle: Why it probably isn't your burglar alarm...
-meta_title: My Burglar Alarm Sensor Is Beeping - Why It Probably Isn't Your
-  Burglar Alarm...
-meta_description: " If you're experiencing a genuine fault with your burglar
-  alarm system or would like it professionally checked, feel free to get in
-  touch with our friendly team. Sales@MyAlarmSecurity.co.uk"
+meta_title: My Alarm Sensor Is Beeping? It's Usually the Battery
+meta_description: If your burglar alarm is beeping or has a genuine fault, we can check it. Call our friendly team on 020 8302 4065 or email sales@myalarmsecurity.co.uk.
 gallery:
   - /images/alarm-sensor-beeping.png
 ---

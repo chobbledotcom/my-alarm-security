@@ -3,10 +3,7 @@ title: Moved into a new home with a Texecom alarm system
 date: 2026-06-16
 subtitle: Call-out for a Texecom alarm system in Sidcup DA15
 meta_title: Texecom alarm system service in Sidcup
-meta_description: Moved into a new home with a Texecom alarm system with error
-  messages and faults on the panel. We can service all makes and models of alarm
-  system including Pyronix, Scantronic, Texecom, Visonic, Veritas and more. Tel
-  020 8302 4065
+meta_description: Moved into a home with a Texecom alarm showing faults? We service all makes, including Pyronix, Texecom and Scantronic. Call 020 8302 4065.
 og_description: "New owners of a Sidcup house were left with a bleeping Texecom panel, so we stripped out the old monitoring and reprogrammed it as an audible-only system."
 gallery:
   - /images/texecom-alarm-1.jpeg

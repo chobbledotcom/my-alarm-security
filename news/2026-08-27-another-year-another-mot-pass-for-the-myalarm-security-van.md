@@ -3,10 +3,7 @@ title: Another Year, Another MOT Pass for the MyAlarm Security Van!
 date: 2026-08-27
 subtitle: With thanks to Neves MOT test centre in Sidcup
 meta_title: MyAlarm Security Local Alarm & CCTV Company in Sidcup
-meta_description: Follow the latest news from MyAlarm Security, your local,
-  family run burglar alarm and CCTV company based in Sidcup. Providing burglar
-  alarm installations, servicing and repairs for homes and businesses across
-  South East London and Kent
+meta_description: News from MyAlarm Security, your family-run burglar alarm and CCTV company in Sidcup. Installations, servicing and repairs across London and Kent.
 og_description: "The van passed its MOT again at Neves in Sidcup - it is out every day with the tools and spares we need to get to customers round Kent and London."
 gallery:
   - /images/van-mot-neves-sidcup.jpeg
