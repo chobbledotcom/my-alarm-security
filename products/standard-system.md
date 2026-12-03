@@ -16,7 +16,19 @@ og_description: >-
   Our most popular package at £699: a Pyronix wireless alarm with a door
   contact, four movement sensors, siren, decoy, app subscription, supplied and
   fitted.
-faqs: []
+faqs:
+  - question: " What does the app do?"
+    answer: >-
+      The app allows you to set and unset your system remotely from anywhere in
+      the world. You can also check if your system is set, and if not, you can
+      set it at the touch of a button on your mobile phone. If your alarm is
+      activated, the app will notify you and will advise which sensor/s has been
+      triggered.
+  - question: "How much is the app? "
+    answer: >-
+      The app is free for the first year and then £25 per year thereafter
+      (subject to manufacturer price increases). You can have numerous devices
+      connected to the app at no additional charge.
 gallery:
   - /images/products/standard-system-599.webp
 specs: []
