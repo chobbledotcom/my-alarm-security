@@ -1,23 +1,28 @@
 ---
 title: Standard System £699
-categories:
-  - categories/burglar-alarms.md
 price: £699.00
 order: 2
-redirect_from:
-  - /products/standard-system-599/
+categories:
+  - categories/burglar-alarms.md
+options: []
+features: []
+filter_attributes: []
+meta_title: Pyronix Alarm. Bexley Orpington Bromley Greenwich
+meta_description: >-
+  Pyronix Burlglar Alarm System, High Quality, Professionally Fitted. Bexley
+  Bromley Orpington Dartford Greenwich
+og_title: "Standard Pyronix Alarm: 4 Sensors & App - £699 Fitted"
+og_description: >-
+  Our most popular package at £699: a Pyronix wireless alarm with a door
+  contact, four movement sensors, siren, decoy, app subscription, supplied and
+  fitted.
+faqs: []
 gallery:
   - /images/products/standard-system-599.webp
-meta_description: Standard Pyronix Alarm System - Fully Certified, Customer
-  Service, High Quality Systems, Professionally Fitted. Bexley Bromley Orpington
-  Sevenoaks Dartford Greenwich
-og_description: "Our most popular package at £699: a Pyronix wireless alarm with
-  a door contact, four movement sensors, siren, decoy app subscription, supplied
-  and fitted."
-og_title: "Standard Pyronix Alarm: 4 Sensors & App - £699 Fitted"
-meta_title: Standard System Pyronix Alarm Package. Door Contact, Movement
-  Sensors, Alarm Siren. Professionally Fitted. Bexley Orpington Bromley
-  Greenwich Sevenoaks - MyAlarm Security
+specs: []
+tabs: []
+redirect_from:
+  - /products/standard-system-599/
 ---
 # Standard System
 
@@ -33,9 +38,9 @@ meta_title: Standard System Pyronix Alarm Package. Door Contact, Movement
 
 **Our Price:** £699.00
 
-Our standard package was designed to suit most residential premises and is by far our most popular package.
+Our Standard Package is suitable for many residential properties and is by far our most popular package. For larger residential and commercial properties, additional sensors and devices can be added to suit the size and layout of the property. 
 
-All of our ready made packages come with a door contact for the front door.  The 4 x pir movement sensors cover a 90 degree angle with a 10 meter coverage and can be pet friendly for dogs and cats up to approx 24 kg. We suggest covering each room on the ground floor which has an entry point and at least one upstairs on the landing for general coverage, however we are happy to do a site survey and go through vulnerable areas, access points and sensor placements with you. Additional sensors can be added to any of our packages.
+All of our ready made packages come with a door contact for the front door. A door contact detects when your door is opened while the alarm is armed. The four pir movement sensors cover a 90 degree angle with a 10 meter detection range and can be configured to be pet friendly for dogs and cats up to approx 24 kg. We recommend protecting every ground floor room with an external entry point, along with at least one sensor on the upstairs landing for general coverage. Additional protection may be recommended for rooms with flat roofs or other accessible entry points. We are always happy to carry out a free site survey and identify vulnerable areas, access points and sensor placements with you. Additional sensors can be added to any of our packages.
 
 Every alarm system we install will come with an external siren for the front of the property and a decoy siren for the rear of the property. When the alarm is activated, the siren will ring with around 100dB which will alert anyone nearby including neighbours and passers-by. If you have an active app subscription, you will also be notified on your mobile phone that the alarm has been triggered.
 
@@ -47,4 +52,6 @@ Every alarm system we install will come with an external siren for the front of 
 
 All of our packages and systems can be customised to suit your property and requirements. Additional movement sensors, door contacts, vibration sensors, keypads, keyfobs, keytags and more can be added to any of our packages to better suit your needs.
 
-If you have any questions about any of our systems, please do not hesitate to get in touch. We offer a free no obligation survey where we can show you a demo kit of the system so you can see exactly what the panel and sensors look like before making your decision.
+If you have any questions about any of our systems, please don't hesitate to get in touch. We offer a free, no obligation survey where we can demonstrate the system with a demo kit and show you exactly what the control panel, sensors and accessories look like before you make your decision.
+
+All of our prices include professional installation. A Standard System typically takes around half a day to install.
