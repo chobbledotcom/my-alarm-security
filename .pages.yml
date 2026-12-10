@@ -41,7 +41,7 @@ content:
       - name: og_description
         type: string
         label: Share Text
-        options: { maxlength: 155 }
+        options: { maxlength: 208 }
         description: Text shown when this page is shared on Facebook, WhatsApp and other apps. Leave blank to use the Meta Description.
       - name: eleventyNavigation
         label: Navigation
@@ -122,7 +122,7 @@ content:
       - name: og_description
         type: string
         label: Share Text
-        options: { maxlength: 155 }
+        options: { maxlength: 208 }
         description: Text shown when this page is shared on Facebook, WhatsApp and other apps. Leave blank to use the Meta Description.
       - name: faqs
         label: FAQs
@@ -184,7 +184,7 @@ content:
       - name: og_description
         type: string
         label: Share Text
-        options: { maxlength: 155 }
+        options: { maxlength: 208 }
         description: Text shown when this page is shared on Facebook, WhatsApp and other apps. Leave blank to use the Meta Description.
       - { name: subtitle, type: string, label: Subtitle }
       - { name: featured, type: boolean, label: Show on homepage }
@@ -223,7 +223,7 @@ content:
       - name: og_description
         type: string
         label: Share Text
-        options: { maxlength: 155 }
+        options: { maxlength: 208 }
         description: Text shown when this page is shared on Facebook, WhatsApp and other apps. Leave blank to use the Meta Description.
       - { name: permalink, type: string, label: Permalink }
       - { name: no_index, type: boolean, label: Hide from search engines }
@@ -337,7 +337,7 @@ content:
       - name: og_description
         type: string
         label: Share Text
-        options: { maxlength: 155 }
+        options: { maxlength: 208 }
         description: Text shown when this page is shared on Facebook, WhatsApp and other apps. Leave blank to use the Meta Description.
       - name: faqs
         label: FAQs
