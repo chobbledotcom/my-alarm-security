@@ -9,7 +9,7 @@ meta_description: >-
   nearby areas, with Pyronix systems, app control and free surveys.
 og_description: >-
   Pyronix burglar alarms in Bexley, Greenwich, Bromley, Orpington, Dartford and
-  surrounding areas with app control. brings a demo kit to every survey.
+  surrounding areas with app control. We bring a demo kit to every survey.
 featured: false
 faqs: []
 gallery: []
