@@ -1,24 +1,37 @@
 ---
 name: Home
 meta_title: Burglar Alarms & CCTV Sidcup Orpington Bromley Bexley
-meta_description: Family-run burglar alarm and CCTV installers based in Sidcup,
-  covering Bexley, Eltham, Orpington, Bromley and nearby areas.
-og_description: We're a family-run burglar alarm and CCTV business based in
-  Sidcup, fitting and servicing burglar alarm systems around Bexley, Eltham,
-  Orpington and the Kent border.
-permalink: /
-layout: home.html
+meta_description: >-
+  Family-run burglar alarm and CCTV installers based in Sidcup, covering Bexley,
+  Eltham, Orpington, Bromley and nearby areas.
+og_description: >-
+  Family-run burglar alarm and CCTV company based in Sidcup, fitting and
+  servicing burglar alarm systems around Bexley, Orpington, Bromley, Greenwich
 eleventyNavigation:
   key: Home
   order: 1
+layout: home.html
+permalink: /
+no_index: false
+faqs: []
+gallery: []
 ---
-# Burglar Alarms and CCTV
+# **Why Choose MyAlarm Security?**
 
-Homes and businesses with no security measures in place are five times more likely to be broken in to than those with simple security measures. Did you know that over 70% of people only have a Home Alarm/Security System, Burglar Alarm or CCTV installed after they or someone they know has been broken into or had an attempted break in? Don't be one of these statistics. Protect what you have with MyAlarm Security.
+We are Matt and Rachel - the husband and wife team behind MyAlarm Security.
 
-We offer the latest in smart technology with Home Security burglar alarms that can be linked to your phone or device and controlled from anywhere in the world providing there is an internet connection. Our CCTV equipment enables the user to view their premises whilst out and about so you have peace of mind that your home, your valuables and your safe haven are secure.
+When you contact us, you will deal directly with us from start to finish - with ongoing support if needed. We believe in honest advice, transparent pricing and treating every customer with the same care and respect we'd expect ourselves.
 
-Specialists in all types of Home Security, Business Security and Building security based in between New Eltham and Sidcup, Bexley and covering Greenwich, Orpington, Swanley, Wilmington, Hextable, Bromley, Gravesend, Chislehurst, Bexleyheath, Ebbsfleet, Welling, Petts Wood, Swanscombe and more. We are right on the borders of London and Kent.
+We know burglar alarm systems inside out. We live and breathe them. With 30 years experience in the security industry, we've seen almost every alarm fault imaginable. That means we can often diagnose and repair problems that others would simply replace. We are experts in Scantronic, Pyronix and Texecom systems and know the systems very well. We also have decades of experience working with other brands such as Menvier, Honeywell, Hikvision and more.
 
-**DBS checked, with £1,000,000 public liability and £10,000,000 employers' liability insurance.**
+We wont baffle you with jargon or try to sell you something that you simple don't need. Whether your alarm needs a battery replacement, a repair, a new part or a complete upgrade, we will explain your options honestly so you can make the right decision for your home or business.
 
+At MyAlarm Security, we believe protecting your home and business starts with the people and a company you can trust. We turn up when we say we are going to. We communicate. We explain things clearly. We charge what we said we'd charge. Our pricing is clear and consistent with no hidden charges or surprise extras. With decades of experience, transparent pricing, friendly and personal service, we're here to make securing your property simple and stress free.
+
+## Not Sure What You Need?
+
+Whether your alarm is beeping, you've just moved home, you're looking to upgrade your security or you've recently experienced a break-in, we are here to help.  Give us a call for friendly, honest advice with no obligation. We'll provide you with free advice, give you an honest quote and then we will leave the decision with you. We believe good customer service speaks for itself so you will never be pressured into making a decision, We wont chase you, bombard you with phone calls or fill your inbox with sales emails. If you choose to work with us we will be delighted, if not, then we will simply thank you for the opportunity. 
+
+We carry full insurance for the work we do, including £1,000,000 public liability and £10,000,000 employers' liability cover, and you can see the [details and certificate](https://app.fastmail.com/pages/insurance/) or just ask us for a copy.
+
+Call our friendly team on **020 8302 4065** or [**Contact Us**](https://app.fastmail.com/contact/) online now.
