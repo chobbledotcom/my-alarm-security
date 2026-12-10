@@ -1,12 +1,18 @@
 ---
-title: Servicing And Repairs
-meta_description: Burglar alarm servicing, repairs, call-outs and battery changes in Sidcup, Bexley, Eltham, Orpington and nearby areas.
-og_description: "We service and repair burglar alarms of any make around Sidcup and Bexley, even if we didn't fit yours, from £95 a service. Send us a photo of the panel."
-meta_title: Burglar Alarm Servicing and Repairs
 eleventyNavigation:
   key: Servicing & Repairs
   order: 5
+title: Servicing And Repairs
+meta_title: Burglar Alarm Servicing and Repairs
+meta_description: >-
+  Burglar alarm servicing, repairs, call-outs and battery changes in Sidcup,
+  Bexley, Eltham, Orpington and nearby areas.
+og_description: >-
+  We service and repair burglar alarms of any make around Sidcup and Bexley,
+  even if we didn't fit yours, from £95 a service. Send us a photo of the panel.
 featured: false
+faqs: []
+gallery: []
 ---
 # Alarm System Service, Maintenance and Repairs
 
@@ -14,40 +20,24 @@ Do you have an existing [burglar alarm system](/categories/burglar-alarms/) that
 
 Here is a list of some of the most common calls we get:
 
-*   Alarm Battery Replacements / Low Battery
-    
-*   Alarm System Maintenance
-    
-*   Alarm faults
-    
-*   Alarm System Bleeping
-    
-*   Error Message on Alarm System
-    
-*   Tamper on Alarm System
-    
-*   Damaged Cable on Alarm System
-    
-*   Faulty Sensor on Alarm System
-    
-*   Keypad Buttons Not Working
-    
-*   Movement Sensor Need Replacing
-    
-*   Door Contact Need Replacing
-    
-*   Engineer Reset
-    
-*   Siren Removal (for rendering or decorating)
-    
-*   Additional Sensors to be Added/Removed
-    
-*   Alarm Siren Ringing
-    
-*   Out of Hours Alarm Engineer
-    
+- Alarm Battery Replacements / Low Battery
+- Alarm System Maintenance
+- Alarm faults
+- Alarm System Bleeping
+- Error Message on Alarm System
+- Tamper on Alarm System
+- Damaged Cable on Alarm System
+- Faulty Sensor on Alarm System
+- Keypad Buttons Not Working
+- Movement Sensor Need Replacing
+- Door Contact Need Replacing
+- Engineer Reset
+- Siren Removal (for rendering or decorating)
+- Additional Sensors to be Added/Removed
+- Alarm Siren Ringing
+- Out of Hours Alarm Engineer
 
-With over 30 years experience, we know most alarm systems - both old and new, inside out - so don't hesitate to get in contact. If you don't know the make or model of your system, just send us a photo of the alarm panel and we can identify it for you. Our email address is [Sales@MyAlarmSecurity.co.uk](mailto:Sales@MyAlarmSecurity.co.uk). Our phone number is 020 8302 4065. You can also head to our [Contact Us](/contact/) page and fill in your details and one of our team will get back to you ASAP.
+With over 30 years experience, we know most alarm systems - both old and new, inside out - so don't hesitate to get in contact. We are specialists in Scantronic, Pyronix and Texacom systems. If you don't know the make or model of your system, just send us a photo of the alarm panel and we can identify it for you. Our email address is [Sales@MyAlarmSecurity.co.uk](mailto:Sales@MyAlarmSecurity.co.uk). Our phone number is 020 8302 4065. You can also head to our [Contact Us](/contact/) page and fill in your details and one of our team will get back to you ASAP.
 
 We offer one-off and emergency call outs, services, alarm system maintenance and alarm system decommissions. Give us a call on 020 8302 4065 or send us an email through our contact form and our friendly team will be happy to help.
 
