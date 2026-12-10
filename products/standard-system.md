@@ -7,7 +7,7 @@ categories:
 options: []
 features: []
 filter_attributes: []
-meta_title: Pyronix Alarm. Bexley Orpington Bromley Greenwich
+meta_title: Burglar Alarm. Bexley Orpington Bromley Greenwich
 meta_description: >-
   Pyronix Burlglar Alarm System, High Quality, Professionally Fitted. Bexley
   Bromley Orpington Dartford Greenwich
@@ -29,6 +29,13 @@ faqs:
       The app is free for the first year and then £25 per year thereafter
       (subject to manufacturer price increases). You can have numerous devices
       connected to the app at no additional charge.
+  - question: "Do I have to have the app? "
+    answer: >-
+      The answer is no, you don't. If you decide that you do not want the app,
+      your alarm system will still work as it should. The only difference is
+      that you will not be able to remotely connect to your system or be
+      notified on the app if the alarm system has been activated. You will have
+      to manually set/unset the system at the alarm panel.
 gallery:
   - /images/products/standard-system-599.webp
 specs: []
@@ -55,12 +62,6 @@ Our Standard Package is suitable for many residential properties and is by far o
 All of our ready made packages come with a door contact for the front door. A door contact detects when your door is opened while the alarm is armed. The four pir movement sensors cover a 90 degree angle with a 10 meter detection range and can be configured to be pet friendly for dogs and cats up to approx 24 kg. We recommend protecting every ground floor room with an external entry point, along with at least one sensor on the upstairs landing for general coverage. Additional protection may be recommended for rooms with flat roofs or other accessible entry points. We are always happy to carry out a free site survey and identify vulnerable areas, access points and sensor placements with you. Additional sensors can be added to any of our packages.
 
 Every alarm system we install will come with an external siren for the front of the property and a decoy siren for the rear of the property. When the alarm is activated, the siren will ring with around 100dB which will alert anyone nearby including neighbours and passers-by. If you have an active app subscription, you will also be notified on your mobile phone that the alarm has been triggered.
-
-**What does the app do?** The app allows you to set and unset your system remotely from anywhere in the world. You can also check if your system is set, and if not, you can set it at the touch of a button on your mobile phone.  If your alarm is activated, the app will notify you and will advise which sensor/s has been triggered.
-
-**How much is the app?** The app is free for the first year and then £25 per year thereafter (subject to manufacturer price increases). You can have numerous devices connected to the app at no additional charge.
-
-**Do I have to have the app?** The answer is no, you don't. If you decide that you do not want the app, your alarm system will still work as it should. The only difference is that you will not be able to remotely connect to your system or be notified on the app if the alarm system has been activated. You will have to manually set/unset the system at the alarm panel.
 
 All of our packages and systems can be customised to suit your property and requirements. Additional movement sensors, door contacts, vibration sensors, keypads, keyfobs, keytags and more can be added to any of our packages to better suit your needs.
 
