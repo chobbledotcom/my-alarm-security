@@ -32,6 +32,6 @@ At MyAlarm Security, we believe protecting your home and business starts with th
 
 Whether your alarm is beeping, you've just moved home, you're looking to upgrade your security or you've recently experienced a break-in, we are here to help.  Give us a call for friendly, honest advice with no obligation. We'll provide you with free advice, give you an honest quote and then we will leave the decision with you. We believe good customer service speaks for itself so you will never be pressured into making a decision, We wont chase you, bombard you with phone calls or fill your inbox with sales emails. If you choose to work with us we will be delighted, if not, then we will simply thank you for the opportunity. 
 
-We carry full insurance for the work we do, including £1,000,000 public liability and £10,000,000 employers' liability cover. We also hold up to date DBS certificates. 
+We carry full insurance for the work we do, including £1,000,000 public liability and £10,000,000 employers' liability cover. We also have up to date DBS certificates. 
 
 Call our friendly team on **020 8302 4065** or [**Contact Us**](https://app.fastmail.com/contact/) online now.
