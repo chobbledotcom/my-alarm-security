@@ -24,7 +24,7 @@ When you contact us, you will deal directly with us from start to finish - with 
 
 We know burglar alarm systems inside out. We live and breathe them. With 30 years experience in the security industry, we've seen almost every alarm fault imaginable. That means we can often diagnose and repair problems that others would simply replace. We are experts in Scantronic, Pyronix and Texecom systems and know the systems very well. We also have decades of experience working with other brands such as Menvier, Honeywell, Hikvision and more.
 
-We wont baffle you with jargon or try to sell you something that you simple don't need. Whether your alarm needs a battery replacement, a repair, a new part or a complete upgrade, we will explain your options honestly so you can make the right decision for your home or business.
+We wont baffle you with jargon or try to sell you something that you simply don't need. Whether your alarm needs a battery replacement, a repair, a new part or a complete upgrade, we will explain your options honestly so you can make the right decision for your home or business.
 
 At MyAlarm Security, we believe protecting your home and business starts with the people and a company you can trust. We turn up when we say we are going to. We communicate. We explain things clearly. We charge what we said we'd charge. Our pricing is clear and consistent with no hidden charges or surprise extras. With decades of experience, transparent pricing, friendly and personal service, we're here to make securing your property simple and stress free.
 
