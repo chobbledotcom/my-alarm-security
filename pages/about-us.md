@@ -33,7 +33,7 @@ MyAlarm Security wasn't created in a boardroom. It was created around our family
 -Respect for your property  
 -Professional installations and repairs  
 -Excellent customer service  
--Trusted by hundreds or homeowners and businesses
+-Trusted by hundreds of homeowners and businesses
 
 ## Our Promise
 
@@ -46,6 +46,6 @@ MyAlarm Security wasn't created in a boardroom. It was created around our family
 
 Our pricing is clear and consistent with no hidden charges or surprise extras. 
 
-Call our friendly team on **020 8302 4065,** Email us at **Sales@MyAlarmSecurity.co.uk** or [Contact Us](https://www.myalarmsecurity.co.uk/contact/) by filling a form on our contact page.
+Call our friendly team on **020 8302 4065,** Email us at [**Sales@MyAlarmSecurity.co.uk**](mailto:Sales@MyAlarmSecurity.co.uk) or [Contact Us](https://www.myalarmsecurity.co.uk/contact/) by filling a form on our contact page.
 
 ![MyAlarm Security](/images/pages/matt-and-daughter.webp)
