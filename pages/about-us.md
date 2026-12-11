@@ -48,4 +48,4 @@ Our pricing is clear and consistent with no hidden charges or surprise extras.
 
 Call our friendly team on **020 8302 4065,** Email us at [**Sales@MyAlarmSecurity.co.uk**](mailto:Sales@MyAlarmSecurity.co.uk) or [Contact Us](https://www.myalarmsecurity.co.uk/contact/) by filling a form on our contact page.
 
-![MyAlarm Security](/images/pages/matt-and-daughter.webp)
+![MyAlarm Security](/images/matt-and-daughter.jpg)
