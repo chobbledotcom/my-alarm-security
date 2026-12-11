@@ -105,11 +105,17 @@ $gap: 1rem;
 /* Ensure content appears above the snow effect and the animated background */
 .top-bar,
 header,
-main,
+main {
+  position: relative;
+  z-index: 2;
+}
+
+/* Below main: the sticky nav's dropdown extends past main's box near the page
+   bottom, and at equal z-index the later CTA band and footer painted over it. */
 .cta-band,
 body > footer {
   position: relative;
-  z-index: 2;
+  z-index: 1;
 }
 
 main .content {
