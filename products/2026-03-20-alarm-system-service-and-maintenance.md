@@ -1,16 +1,27 @@
 ---
-title: Alarm System Service and Maintenance
+title: Alarm System Servicing & Maintenance
+thumbnail: /images/web-photo-1.jpg
+price: From £95
 categories:
   - categories/servicing-and-repairs.md
-price: From £95
-og_title: "Burglar Alarm Service & Repair from £95, No Contract"
+options: []
+features: []
+filter_attributes: []
 meta_title: Burglar Alarm Service and Maintenance from £95.00
-meta_description: Burglar Alarm Maintenance Service And Battery Orpington. CCTV
-  Company In Orpington Bromley Bexleyheath Sidcup Dartford
-og_description: "We service and repair alarms we didn't fit, from £95 with no contract. Batteries and spare sensors travel on the van, and we know most panels inside out."
-thumbnail: /images/web-photo-1.jpg
+meta_description: >-
+  Burglar Alarm Maintenance Service And Battery Orpington. CCTV Company In
+  Orpington Bromley Bexleyheath Sidcup Dartford
+og_title: Burglar Alarm Service & Repair from £95, No Contract
+og_description: >-
+  We service and repair alarms we didn't fit, from £95 with no contract.
+  Batteries and spare sensors travel on the van, and we know most panels inside
+  out.
+faqs: []
 gallery:
   - /images/web-photo-1-1.jpg
+specs: []
+tabs: []
+redirect_from: []
 ---
 We are specialists in all types of home and business security with over 30 years experience. There isn't many alarm panels on the market that we don't know. We offer alarm service, maintenance & battery changes without the hefty contracted monthly and yearly contracts. We understand that not everyone wants to be tied into a contract so we offer call outs as and when needed. You just pay for us when you need or want us. It doesn't matter that we didn't install your alarm system, having been in the trade for as long as we have, we know most panels inside out and carry stock including alarm batteries and replacement sensors on board our vans at all times.
 
