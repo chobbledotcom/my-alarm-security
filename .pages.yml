@@ -16,6 +16,8 @@ content:
     type: collection
     subfolders: false
     filename: "{primary}.md"
+    exclude:
+      - gallery.md
     view:
       fields:
         - name
@@ -64,6 +66,125 @@ content:
         label: Gallery
         options:
           multiple: true
+  - name: page-gallery
+    label: Gallery Page
+    type: file
+    path: pages/gallery.md
+    fields:
+      - { name: name, type: string, label: Page Name }
+      - { name: heading, type: string, label: Main Heading, required: true }
+      - name: subtitle
+        type: text
+        label: Subheading
+        description: Shown directly under the main heading.
+      - { name: body, type: rich-text, label: Intro Text }
+      - name: hero_buttons
+        label: Top Buttons
+        type: object
+        list: true
+        fields:
+          - { name: label, type: string, label: Button Text, required: true }
+          - { name: url, type: string, label: Link, required: true }
+          - name: primary
+            type: boolean
+            label: Solid Red Button
+            default: false
+            description: Turn on for a solid red button, or leave off for an outline button.
+      - name: hero_points
+        type: string
+        label: Key Details
+        list: true
+        description: Short notes shown under the top buttons (for example prices and stock carried).
+      - name: all_panels_label
+        type: string
+        label: All Panels Filter Tab Label
+        default: All panels
+      - name: panel_brands
+        label: Alarm Panel Brands
+        description: Brand sections shown on the gallery page, in display order. Drag brands or photos to reorder them.
+        type: object
+        list: true
+        fields:
+          - { name: name, type: string, label: Brand Name, required: true }
+          - name: logo
+            type: image
+            label: Brand Logo
+            description: Optional logo shown beside the brand heading (for example from images/Brands).
+          - { name: summary, type: text, label: Brand Description }
+          - name: panels
+            label: Panel Photos
+            type: object
+            list: true
+            fields:
+              - { name: image, type: image, label: Photo, required: true }
+              - name: label
+                type: string
+                label: Panel Label
+                description: Caption shown under the photo and used as alt text. Leave blank to build it from the file name.
+      - name: unlisted
+        label: Panel Not Listed Note
+        description: Callout shown below the panel gallery. Leave Heading and Text blank to hide it.
+        type: object
+        fields:
+          - { name: heading, type: string, label: Heading }
+          - { name: body, type: rich-text, label: Text }
+          - name: buttons
+            label: Buttons
+            type: object
+            list: true
+            fields:
+              - { name: label, type: string, label: Button Text, required: true }
+              - { name: url, type: string, label: Link, required: true }
+              - name: primary
+                type: boolean
+                label: Solid Red Button
+                default: false
+      - name: lightbox
+        label: Enlarged Photo Popup
+        description: Text and buttons shown at the bottom when a visitor clicks a photo to enlarge it.
+        type: object
+        fields:
+          - { name: prompt, type: string, label: Prompt Text }
+          - { name: call_label, type: string, label: Call Button Text }
+          - { name: call_url, type: string, label: Call Button Link }
+          - { name: contact_label, type: string, label: Contact Button Text }
+          - { name: contact_url, type: string, label: Contact Button Link }
+          - { name: email_label, type: string, label: Email Link Text }
+          - { name: email_address, type: string, label: Email Address }
+          - name: email_subject_prefix
+            type: string
+            label: Email Subject Prefix
+            description: The panel label is added after this text when a visitor clicks the email link.
+      - { name: faqs_heading, type: string, label: FAQs Heading }
+      - name: faqs
+        label: FAQs
+        type: object
+        list: true
+        fields:
+          - { name: question, type: string, label: Question, required: true }
+          - { name: answer, type: rich-text, label: Answer, required: true }
+      - { name: meta_title, type: string, label: Meta Title, options: { maxlength: 55 } }
+      - name: meta_description
+        type: string
+        label: Meta Description
+        options: { maxlength: 155 }
+      - name: og_title
+        type: string
+        label: Share Title
+        options: { maxlength: 70 }
+        description: Title shown when this page is shared on Facebook, WhatsApp, email and other apps. Leave blank to use the page title.
+      - name: og_description
+        type: string
+        label: Share Text
+        options: { maxlength: 208 }
+        description: Text shown when this page is shared on Facebook, WhatsApp and other apps. Leave blank to use the Meta Description.
+      - name: eleventyNavigation
+        label: Navigation
+        type: object
+        fields:
+          - { name: key, type: string, label: Menu Label }
+          - { name: order, type: number, label: Menu Order }
+      - { name: no_index, type: boolean, label: Hide from search engines }
   - name: products
     label: Products
     path: products

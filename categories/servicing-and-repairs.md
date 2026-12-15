@@ -37,7 +37,7 @@ Here is a list of some of the most common calls we get:
 - Alarm Siren Ringing
 - Out of Hours Alarm Engineer
 
-With over 30 years experience, we know most alarm systems - both old and new, inside out - so don't hesitate to get in contact. We are specialists in Scantronic, Pyronix and Texacom systems. If you don't know the make or model of your system, just send us a photo of the alarm panel and we can identify it for you. Our email address is [Sales@MyAlarmSecurity.co.uk](mailto:Sales@MyAlarmSecurity.co.uk). Our phone number is 020 8302 4065. You can also head to our [Contact Us](/contact/) page and fill in your details and one of our team will get back to you ASAP.
+With over 30 years experience, we know most alarm systems - both old and new, inside out - so don't hesitate to get in contact. We are specialists in Scantronic, Pyronix and Texacom systems. You can look through our [alarm panel gallery](/gallery/#content) to see if you spot yours, and if you don't know the make or model of your system, just send us a photo of the alarm panel and we can identify it for you. Our email address is [Sales@MyAlarmSecurity.co.uk](mailto:Sales@MyAlarmSecurity.co.uk). Our phone number is 020 8302 4065. You can also head to our [Contact Us](/contact/) page and fill in your details and one of our team will get back to you ASAP.
 
 We offer one-off and emergency call outs, services, alarm system maintenance and alarm system decommissions. Give us a call on 020 8302 4065 or send us an email through our contact form and our friendly team will be happy to help.
 
