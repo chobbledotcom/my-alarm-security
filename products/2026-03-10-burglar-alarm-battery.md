@@ -59,6 +59,6 @@ There are a few common signs that a battery may be reaching the end of its life:
 - Your external siren is reporting a fault (flashing/beeping)
 - You cant stop the alarm siren from ringing
 
-Not sure which battery you need? 
+## Not sure which battery you need? 
 
 Some alarm systems have very little branding. If you're unsure, simply email us a photograph of your alarm keypad or control panel to [**Sales@MyAlarmSecurity.co.uk**](mailto:Sales@MyAlarmSecurity.co.uk) and we'll identify it. Take a look at our gallery of customer alarm system panels that we have worked on - maybe you will spot one that looks like yours.
