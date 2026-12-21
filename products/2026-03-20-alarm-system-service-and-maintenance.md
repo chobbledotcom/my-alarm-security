@@ -14,7 +14,7 @@ meta_description: >-
 og_title: Burglar Alarm Service & Repair from £95, No Contract
 og_description: >-
   We service and repair alarms we didn't fit, from £95 with no contract.
-  Batteries and spare sensors travel on the van, and we know most panels inside
+  Batteries and spare sensors travel on the van and we know most panels inside
   out.
 faqs: []
 gallery:
