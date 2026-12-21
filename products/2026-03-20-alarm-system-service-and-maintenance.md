@@ -9,8 +9,8 @@ features: []
 filter_attributes: []
 meta_title: Burglar Alarm Service and Maintenance from £95.00
 meta_description: >-
-  Burglar Alarm Maintenance Service And Battery Orpington. CCTV Company In
-  Orpington Bromley Bexleyheath Sidcup Dartford
+  Burglar Alarm Maintenance Service And Battery Orpington Bromley Bexleyheath
+  Sidcup Dartford Greenwich
 og_title: Burglar Alarm Service & Repair from £95, No Contract
 og_description: >-
   We service and repair alarms we didn't fit, from £95 with no contract.
@@ -23,6 +23,40 @@ specs: []
 tabs: []
 redirect_from: []
 ---
-We are specialists in all types of home and business security with over 30 years experience. There isn't many alarm panels on the market that we don't know. We offer alarm service, maintenance & battery changes without the hefty contracted monthly and yearly contracts. We understand that not everyone wants to be tied into a contract so we offer call outs as and when needed. You just pay for us when you need or want us. It doesn't matter that we didn't install your alarm system, having been in the trade for as long as we have, we know most panels inside out and carry stock including alarm batteries and replacement sensors on board our vans at all times.
+# **Burglar Alarm Servicing &amp; Maintenance** 
 
-So you have an existing intruder alarm system that you would like looked at, serviced, repaired or upgraded? Maybe the batteries need replacing or the keypad no longer works? Or maybe you're having decorating done or home improvements and need a sensor or door contact removed or replaced? Do you have an error message or warning light displayed or flashing on the alarm panel? One of the first things we will ask is 'what is the brand or model of alarm system that you have?' We work on all brands of alarm systems including Pyronix, Scantronic, Menvier, Visonic, Texecom, Veritas, Eaton, Cooper, Galaxy, Honeywell. We do not service DIY systems such as Ring and Yale alarm systems. We can source parts and batteries for any system providing they are not obsolete. Lots of alarm systems don't have any visible names on them, or maybe the name has rubbed off. Some alarm panels just have numbers on! Believe it or not, we can identify an alarm panel just from these numbers. Maybe your alarm system says Visonic or Veritas, or just has the numbers 9651. You can check our [alarm panel gallery](/gallery/#content) to see examples of panels we work on, or if you don't know the make or model of your system, just send us a photo of the alarm panel and we can identify it for you. Our email address is [Sales@MyAlarmSecurity.Co.UK](mailto:Sales@MyAlarmSecurity.Co.UK) or you can [contact us](/contact/) direct.
+## **Already have an alarm system?**  
+
+Whether your burglar alarm was installed by us, another security company or was already in your property when you moved in, we can help look after it.  With decades of experience working with home and business security systems, we're familiar with a huge range of makes and models of burglar alarm systems.  We provide burglar alarm servicing, maintenance and callouts as required, without the need for monthly subscriptions or annual maintenance contracts. You simply get in touch when you need us. 
+
+## **What does our alarm servicing cover?** 
+
+An alarm system maintenance/service will consist of a thorough examination of all aspects of your burglar alarm system. The detectors will be checked at all points, the batteries assessed, audible warning devices tested and we check to make sure that each component is working efficiently to ensure you are protected. The control panel of some alarm systems will usually store records of all alarm activations, malfunctions and issues.   
+
+A service does not eliminate or predict future equipment failure however they do identify any faults or low batteries on the system at that particular time.  
+
+## **New homeowner** 
+
+Moved into a new property with an existing alarm system already in place? We can take a look at the system, help you understand how it works, reset the codes and get you familiar with its operation. 
+
+If your system is a Pyronix or Texacom system and has the app functionality, we can get you set up with an app subscription! Contact us for more information. 
+
+## **We work on most makes and models of alarm systems** 
+
+One of the most common questions we're asked is whether we can service an alarm system that we didn't install. The answer is YES! Even if you dont have the codes! 
+
+We regularly work on systems installed by other companies and are familiar with many of the popular alarm manufacturers, including: Pyronix, Scantronic, Texecom, Menvier, Visonic, Veritas, Eaton, Cooper, Galaxy and Honeywell. 
+
+We don't service DIY alarm systems such as Ring and Yale. 
+
+## **No contracts or ongoing commitments** 
+
+We understand that not everyone wants to be tied into a monthly or yearly agreement. That's why we offer a straightforward callout service. Whether you need a one-off alarm system service, battery replacements, a sensor or another alarm component moved or replaced or help with a particular fault, you can contact us when you need us. We also offer system decommissions and removal.  
+
+## **Not sure what alarm system you have?** 
+
+Don't worry. It's surprisingly common for people not to know the make or model of their alarm system as some panels have no obvious branding, labels can wear away over time and others display little more than a series of numbers. We've identified plenty of systems from nothing more than a model number or a photograph. 
+
+If you're unsure what you've got, simply email us a photo of your alarm keypad or the control panel and we'll identify it for you. Alternatively, take a look in our gallery of panels that we have previously worked on and see if you can match yours. 
+
+Our email address is [Sales@MyAlarmSecurity.Co.UK](mailto:Sales@MyAlarmSecurity.Co.UK) or you can [contact us](/contact/) direct by filling in your details in our online form and we will get straight back to you. No AI, no bots, no automated replies. Just a friendly and helpful human.
