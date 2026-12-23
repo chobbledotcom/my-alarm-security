@@ -1,0 +1,246 @@
+{%- comment -%}
+  Alarm panel identification gallery embedded on Servicing & Repairs.
+  All copy, buttons, brand groups, photos, captions, callout note, lightbox
+  prompts and FAQs come from pages/gallery.md via _data/panel_gallery.js so
+  the whole gallery stays editable in Pages CMS.
+{%- endcomment -%}
+
+<section
+  class="panel-gallery-section"
+  id="alarm-panel-gallery"
+  aria-labelledby="panel-gallery-heading"
+>
+  <div class="panel-gallery-header">
+    <div class="panel-gallery-header-copy">
+      <h2 id="panel-gallery-heading">{{ panel_gallery.heading }}</h2>
+      {%- if panel_gallery.subtitle -%}
+        <p class="panel-gallery-lead">{{ panel_gallery.subtitle }}</p>
+      {%- endif -%}
+      {%- if panel_gallery.intro -%}
+        <div class="panel-gallery-intro">
+          {{ panel_gallery.intro | renderContent: "md" }}
+        </div>
+      {%- endif -%}
+    </div>
+
+    {%- if panel_gallery.hero_buttons.size > 0 -%}
+      <p class="panel-gallery-actions">
+        {%- for btn in panel_gallery.hero_buttons -%}
+          {%- if btn.label and btn.url -%}
+            <a
+              class="{% if btn.primary %}button-primary{% else %}button-secondary{% endif %}"
+              href="{{ btn.url }}"
+            >{{ btn.label }}</a>
+          {%- endif -%}
+        {%- endfor -%}
+      </p>
+    {%- endif -%}
+
+    {%- if panel_gallery.hero_points.size > 0 -%}
+      <ul class="panel-gallery-points">
+        {%- for point in panel_gallery.hero_points -%}
+          <li>{{ point }}</li>
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+  </div>
+
+  {%- if panel_gallery.brands.size > 0 -%}
+    <div class="panel-gallery" id="all-panels" data-panel-gallery>
+      <div class="panel-filter-bar" role="region" aria-label="Filter alarm panels by brand">
+        <ul class="panel-filter-list">
+          <li>
+            <a
+              href="#all-panels"
+              class="panel-filter-tab is-active"
+              data-brand-filter="all"
+              aria-current="true"
+            >
+              <span>{{ panel_gallery.all_panels_label }}</span>
+              <span class="panel-filter-count">({{ panel_gallery.total }})</span>
+            </a>
+          </li>
+          {%- for brand in panel_gallery.brands -%}
+            <li>
+              <a
+                href="#brand-{{ brand.slug }}"
+                class="panel-filter-tab"
+                data-brand-filter="{{ brand.slug }}"
+              >
+                <span>{{ brand.name }}</span>
+                <span class="panel-filter-count">({{ brand.count }})</span>
+              </a>
+            </li>
+          {%- endfor -%}
+        </ul>
+        <p class="panel-filter-status" data-filter-status aria-live="polite">
+          Showing all {{ panel_gallery.total }} {% if panel_gallery.total == 1 %}panel{% else %}panels{% endif %}.
+        </p>
+      </div>
+
+      {%- for brand in panel_gallery.brands -%}
+        <section
+          class="panel-brand"
+          id="brand-{{ brand.slug }}"
+          data-panel-brand="{{ brand.slug }}"
+          data-brand-name="{{ brand.name | escape }}"
+          data-brand-count="{{ brand.count }}"
+          aria-labelledby="heading-{{ brand.slug }}"
+        >
+          <div class="panel-brand-header">
+            <div class="panel-brand-title-row">
+              <h3 id="heading-{{ brand.slug }}">{{ brand.name }}</h3>
+              {%- if brand.logo -%}
+                <img
+                  class="panel-brand-logo"
+                  src="{{ brand.logo }}"
+                  alt=""
+                  loading="lazy"
+                  eleventy:ignore
+                />
+              {%- endif -%}
+            </div>
+            {%- if brand.summary -%}
+              <p class="panel-brand-summary">{{ brand.summary }}</p>
+            {%- endif -%}
+          </div>
+
+          <ul class="panel-grid">
+            {%- for panel in brand.panels -%}
+              {%- assign img_loading = "lazy" -%}
+              {%- if panel.index < 8 -%}
+                {%- assign img_loading = "eager" -%}
+              {%- endif -%}
+              <li>
+                <div class="panel-card">
+                  <a
+                    href="{{ panel.image }}"
+                    class="panel-card-trigger"
+                    data-panel-trigger
+                    data-panel-brand="{{ panel.brand | escape }}"
+                    data-panel-label="{{ panel.label | escape }}"
+                    aria-label="View larger photo of {{ panel.label | escape }}"
+                  >
+                    <div class="panel-card-media">
+                      {%- image panel.image, panel.alt, "320,640,960", "", "(min-width: 1050px) 280px, (min-width: 769px) 30vw, 46vw", "", img_loading, true, true -%}
+                    </div>
+                    <div class="panel-card-caption">
+                      <span class="panel-card-label">{{ panel.label }}</span>
+                    </div>
+                  </a>
+                </div>
+              </li>
+            {%- endfor -%}
+          </ul>
+        </section>
+      {%- endfor -%}
+    </div>
+  {%- endif -%}
+
+  {%- assign unlisted = panel_gallery.unlisted -%}
+  {%- if unlisted.heading or unlisted.body -%}
+    <section class="panel-unlisted" aria-labelledby="panel-unlisted-heading">
+      <div class="panel-unlisted-text">
+        {%- if unlisted.heading -%}
+          <h2 id="panel-unlisted-heading">{{ unlisted.heading }}</h2>
+        {%- endif -%}
+        {%- if unlisted.body -%}
+          {{ unlisted.body | renderContent: "md" }}
+        {%- endif -%}
+      </div>
+      {%- if unlisted.buttons.size > 0 -%}
+        <div class="panel-unlisted-actions">
+          {%- for btn in unlisted.buttons -%}
+            {%- if btn.label and btn.url -%}
+              <a
+                class="{% if btn.primary %}button-primary{% else %}button-secondary{% endif %}"
+                href="{{ btn.url }}"
+              >{{ btn.label }}</a>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </section>
+  {%- endif -%}
+
+  {%- if panel_gallery.faqs.size > 0 -%}
+    <section class="panel-gallery-faqs" aria-labelledby="panel-faqs-heading">
+      <h2 id="panel-faqs-heading">{{ panel_gallery.faqs_heading }}</h2>
+      {%- include "faq.html", faqs: panel_gallery.faqs -%}
+    </section>
+  {%- endif -%}
+</section>
+
+{%- assign lb = panel_gallery.lightbox -%}
+<dialog
+  class="panel-lightbox"
+  id="panel-lightbox"
+  data-panel-lightbox
+  aria-labelledby="panel-lightbox-title"
+>
+  <div class="panel-lightbox-shell">
+    <div class="panel-lightbox-header">
+      <h2 id="panel-lightbox-title" data-lightbox-title></h2>
+      <div class="panel-lightbox-controls">
+        <span class="panel-lightbox-counter" data-lightbox-counter></span>
+        <button
+          type="button"
+          class="panel-lightbox-close"
+          data-lightbox-close
+          aria-label="Close photo"
+        >
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="panel-lightbox-body">
+      <button
+        type="button"
+        class="panel-lightbox-nav"
+        data-lightbox-prev
+        aria-label="Previous alarm panel"
+      >
+        <span aria-hidden="true">‹</span>
+      </button>
+      <div class="panel-lightbox-stage" data-lightbox-stage></div>
+      <button
+        type="button"
+        class="panel-lightbox-nav"
+        data-lightbox-next
+        aria-label="Next alarm panel"
+      >
+        <span aria-hidden="true">›</span>
+      </button>
+    </div>
+
+    {%- if lb.prompt or lb.call_label or lb.contact_label or lb.email_label -%}
+      <div class="panel-lightbox-footer">
+        {%- if lb.prompt -%}
+          <p>{{ lb.prompt }}</p>
+        {%- endif -%}
+        {%- if lb.call_label or lb.contact_label or lb.email_label -%}
+          <p class="panel-lightbox-actions">
+            {%- if lb.call_label and lb.call_url -%}
+              <a class="button-primary" href="{{ lb.call_url }}">{{ lb.call_label }}</a>
+            {%- endif -%}
+            {%- if lb.contact_label and lb.contact_url -%}
+              <a class="button-secondary" href="{{ lb.contact_url }}" data-lightbox-contact>{{ lb.contact_label }}</a>
+            {%- endif -%}
+            {%- if lb.email_label and lb.email_address -%}
+              <a
+                class="panel-lightbox-email"
+                href="mailto:{{ lb.email_address }}"
+                data-lightbox-email
+                data-email-address="{{ lb.email_address | escape }}"
+                data-email-subject-prefix="{{ lb.email_subject_prefix | default: 'Alarm panel enquiry -' | escape }}"
+              >{{ lb.email_label }}</a>
+            {%- endif -%}
+          </p>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+  </div>
+</dialog>
+
+<script type="module" src="{{ '/assets/js/panel-gallery.js' | cacheBust }}"></script>

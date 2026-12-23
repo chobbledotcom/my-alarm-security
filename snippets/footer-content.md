@@ -8,7 +8,6 @@ Family run burglar alarm and CCTV installers based in Sidcup, covering South Eas
   - [Burglar alarms](/categories/burglar-alarms/#content)
   - [CCTV systems](/categories/cctv/#content)
   - [Servicing and repairs](/categories/servicing-and-repairs/#content)
-  - [Alarm panel gallery](/gallery/#content)
   - [Access control](/categories/access-control/#content)
   - [Special offers](/categories/special-offers/#content)
 - **MyAlarm Security**

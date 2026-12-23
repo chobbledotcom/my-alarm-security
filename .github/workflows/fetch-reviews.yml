@@ -56,7 +56,24 @@ jobs:
     if: failure()
     steps:
       - name: Send failure notification
-        uses: NiNiyas/ntfy-action@master
-        with:
-          url: 'https://ntfy.sh'
-          topic: ${{ secrets.NTFY_TOPIC }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          REPO: ${{ github.repository }}
+          WORKFLOW: ${{ github.workflow }}
+          REF_NAME: ${{ github.ref_name }}
+          EVENT_NAME: ${{ github.event_name }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then
+            echo "NTFY_TOPIC secret is not set" >&2
+            exit 1
+          fi
+          BODY=$(printf "Repo: %s (%s)\nEvent: %s\nRun: %s" "$REPO" "$REF_NAME" "$EVENT_NAME" "$RUN_URL")
+          curl -fsS \
+            -H "Title: ${WORKFLOW} failed (${REPO#*/})" \
+            -H "Priority: high" \
+            -H "Tags: rotating_light" \
+            -H "Click: ${RUN_URL}" \
+            -H "Actions: view, Open failed run, ${RUN_URL}" \
+            --data-binary "$BODY" \
+            "https://ntfy.sh/${NTFY_TOPIC}"

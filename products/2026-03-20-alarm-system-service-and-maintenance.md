@@ -2,6 +2,7 @@
 title: Alarm System Servicing & Maintenance
 thumbnail: /images/web-photo-1.jpg
 price: From £95
+order: 1
 categories:
   - categories/servicing-and-repairs.md
 options: []

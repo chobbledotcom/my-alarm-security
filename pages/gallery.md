@@ -1,5 +1,4 @@
 ---
-name: Gallery
 heading: Alarm Panel Gallery
 subtitle: >-
   If you spot your alarm panel below, we can service it, fix faults on it, or
@@ -51,8 +50,6 @@ panel_brands:
         label: Texecom Premier burglar alarm panel
       - image: /images/alarm-panels/texecom/texecom-premier-burglar-alarm-system-panel.jpg
         label: Texecom Premier burglar alarm system panel
-      - image: /images/alarm-panels/texecom/texecom-premier-control-panel-with-keypad.jpg
-        label: Texecom Premier control panel with keypad
       - image: /images/alarm-panels/texecom/texecom-premier-elite-alarm-panel.jpg
         label: Texecom Premier Elite alarm panel
       - image: /images/alarm-panels/texecom/texecom-premier-elite-panel.jpg
@@ -63,8 +60,6 @@ panel_brands:
         label: Texecom Premier panel
       - image: /images/alarm-panels/texecom/texecom-smartcom-panel.jpg
         label: Texecom SmartCom panel
-      - image: /images/alarm-panels/texecom/texecom-veritas-8-alarm.jpg
-        label: Texecom Veritas 8 alarm
       - image: /images/alarm-panels/texecom/texecom-veritas-alarm-keypad.jpg
         label: Texecom Veritas alarm keypad
       - image: /images/alarm-panels/texecom/texecom-veritas-burglar-alarm-panel.jpg
@@ -80,8 +75,8 @@ panel_brands:
       show a number like 9448, 9651 or 9751, and we still service and repair
       them.
     panels:
-      - image: /images/alarm-panels/scantronic/scantronic-9427-9448-alarm-panel.jpg
-        label: Scantronic 9427 / 9448 alarm panel
+      - image: /images/alarm-panels/scantronic/scantronic-9427-alarm-panel.jpg
+        label: Scantronic 9427 alarm panel
       - image: /images/alarm-panels/scantronic/scantronic-9448-alarm-panel.jpg
         label: Scantronic 9448 alarm panel
       - image: /images/alarm-panels/scantronic/scantronic-9651-alarm-panel.jpg
@@ -92,8 +87,6 @@ panel_brands:
         label: Scantronic 9751 burglar alarm
       - image: /images/alarm-panels/scantronic/scantronic-9930-alarm-panel.jpg
         label: Scantronic 9930 alarm panel
-      - image: /images/alarm-panels/scantronic/scantronic-burglar-alarm-panel-9100.jpg
-        label: Scantronic burglar alarm panel 9100
       - image: /images/alarm-panels/scantronic/scantronic-i-on16-alarm-panel.jpg
         label: Scantronic i-on16 alarm panel
   - name: Honeywell
@@ -166,8 +159,8 @@ unlisted:
     - label: Email us a photo
       url: mailto:sales@MyAlarmSecurity.co.uk?subject=Photo%20of%20my%20alarm%20panel
       primary: true
-    - label: Servicing & repairs info
-      url: /categories/servicing-and-repairs/#content
+    - label: Contact us
+      url: /contact/#content
       primary: false
 lightbox:
   prompt: If this looks like your panel, give us a ring or send a message and we can get it booked in.
@@ -203,21 +196,7 @@ faqs:
       We do not service or repair DIY alarm systems such as Ring or Yale, and if
       an older panel has become obsolete and spares are no longer made we will
       tell you honestly and talk through replacement options.
-meta_title: Alarm Panel Gallery - Panels We Service & Repair
-meta_description: >-
-  Spot your alarm panel here? We service, repair and change batteries on
-  Texecom, Scantronic, Pyronix, Honeywell, Menvier, Visonic and more around
-  Sidcup.
-og_title: Alarm Panel Gallery - Spot Yours and We Can Fix It
-og_description: >-
-  Photos of real alarm panels we service and repair around Sidcup, Bexley,
-  Bromley and Orpington. If you spot yours, give us a ring - and if it's not
-  here, send us a photo and we can usually tell from that.
-eleventyNavigation:
-  key: Gallery
-  order: 35
-layout: gallery.html
-permalink: /gallery/
-no_index: false
+permalink: false
+eleventyExcludeFromCollections: true
 ---
 These are real burglar alarm panels and keypads we have worked on around Sidcup, Bexley, Eltham, Bromley, Orpington and Dartford. Click any photo for a closer look, or pick a brand below if you can still read the name on yours.

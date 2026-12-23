@@ -24,8 +24,15 @@ layout: base
   {% include "products-list.html" %}
 {% endif %}
 
+{% if show_panel_gallery %}
+  {%- include "panel-gallery.html" -%}
+{% endif %}
+
 <div class="design-system">
-  <div class="prose">{{ content }}</div>
+  {% assign trimmed_content = content | strip %}
+  {% if trimmed_content != "" %}
+    <div class="prose">{{ content }}</div>
+  {% endif %}
   <section class="brands">
     {%- include "brands-list.html" -%}
   </section>

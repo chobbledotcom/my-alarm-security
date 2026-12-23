@@ -209,7 +209,33 @@ jobs:
     if: failure()
     steps:
       - name: Send failure notification
-        uses: NiNiyas/ntfy-action@master
-        with:
-          url: 'https://ntfy.sh'
-          topic: ${{ secrets.NTFY_TOPIC }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          REPO: ${{ github.repository }}
+          WORKFLOW: ${{ github.workflow }}
+          REF_NAME: ${{ github.ref_name }}
+          EVENT_NAME: ${{ github.event_name }}
+          ACTOR: ${{ github.actor }}
+          SHA: ${{ github.sha }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then
+            echo "NTFY_TOPIC secret is not set" >&2
+            exit 1
+          fi
+          SHORT_SHA="${SHA:0:7}"
+          FIRST_LINE="${COMMIT_MSG%%$'\n'*}"
+          BODY=$(printf "Repo: %s (%s)\nEvent: %s by %s\nCommit: %s" "$REPO" "$REF_NAME" "$EVENT_NAME" "$ACTOR" "$SHORT_SHA")
+          if [ -n "$FIRST_LINE" ]; then
+            BODY=$(printf "%s - %s" "$BODY" "$FIRST_LINE")
+          fi
+          BODY=$(printf "%s\nRun: %s" "$BODY" "$RUN_URL")
+          curl -fsS \
+            -H "Title: ${WORKFLOW} failed (${REPO#*/})" \
+            -H "Priority: high" \
+            -H "Tags: rotating_light" \
+            -H "Click: ${RUN_URL}" \
+            -H "Actions: view, Open failed run, ${RUN_URL}" \
+            --data-binary "$BODY" \
+            "https://ntfy.sh/${NTFY_TOPIC}"

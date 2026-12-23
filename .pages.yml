@@ -67,16 +67,15 @@ content:
         options:
           multiple: true
   - name: page-gallery
-    label: Gallery Page
+    label: Alarm Panel Gallery
     type: file
     path: pages/gallery.md
     fields:
-      - { name: name, type: string, label: Page Name }
-      - { name: heading, type: string, label: Main Heading, required: true }
+      - { name: heading, type: string, label: Gallery Heading, required: true }
       - name: subtitle
         type: text
         label: Subheading
-        description: Shown directly under the main heading.
+        description: Shown directly under the gallery heading on the Servicing & Repairs page.
       - { name: body, type: rich-text, label: Intro Text }
       - name: hero_buttons
         label: Top Buttons
@@ -101,7 +100,7 @@ content:
         default: All panels
       - name: panel_brands
         label: Alarm Panel Brands
-        description: Brand sections shown on the gallery page, in display order. Drag brands or photos to reorder them.
+        description: Brand sections shown in the panel gallery on Servicing & Repairs, in display order. Drag brands or photos to reorder them.
         type: object
         list: true
         fields:
@@ -163,28 +162,6 @@ content:
         fields:
           - { name: question, type: string, label: Question, required: true }
           - { name: answer, type: rich-text, label: Answer, required: true }
-      - { name: meta_title, type: string, label: Meta Title, options: { maxlength: 55 } }
-      - name: meta_description
-        type: string
-        label: Meta Description
-        options: { maxlength: 155 }
-      - name: og_title
-        type: string
-        label: Share Title
-        options: { maxlength: 70 }
-        description: Title shown when this page is shared on Facebook, WhatsApp, email and other apps. Leave blank to use the page title.
-      - name: og_description
-        type: string
-        label: Share Text
-        options: { maxlength: 208 }
-        description: Text shown when this page is shared on Facebook, WhatsApp and other apps. Leave blank to use the Meta Description.
-      - name: eleventyNavigation
-        label: Navigation
-        type: object
-        fields:
-          - { name: key, type: string, label: Menu Label }
-          - { name: order, type: number, label: Menu Order }
-      - { name: no_index, type: boolean, label: Hide from search engines }
   - name: products
     label: Products
     path: products
@@ -321,6 +298,7 @@ content:
         label: Gallery
         options:
           multiple: true
+      - { name: redirect_from, type: string, label: Redirect From, list: true }
   - name: news
     label: News
     path: news

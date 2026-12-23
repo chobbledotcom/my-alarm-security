@@ -90,7 +90,7 @@ const buildPanelGallery = () => {
     throw new Error(`Gallery page not found: ${GALLERY_PAGE_PATH}`);
   }
 
-  const { data } = matter.read(GALLERY_PAGE_PATH);
+  const { data, content } = matter.read(GALLERY_PAGE_PATH);
   if (!Array.isArray(data.panel_brands)) {
     throw new Error(
       `Expected panel_brands array in ${GALLERY_PAGE_PATH} frontmatter`,
@@ -145,6 +145,28 @@ const buildPanelGallery = () => {
     .filter(Boolean);
 
   return {
+    heading:
+      typeof data.heading === "string" && data.heading.trim()
+        ? data.heading.trim()
+        : "Alarm Panel Gallery",
+    subtitle:
+      typeof data.subtitle === "string" && data.subtitle.trim()
+        ? data.subtitle.trim()
+        : null,
+    intro: typeof content === "string" && content.trim() ? content.trim() : null,
+    hero_buttons: Array.isArray(data.hero_buttons) ? data.hero_buttons : [],
+    hero_points: Array.isArray(data.hero_points) ? data.hero_points : [],
+    all_panels_label:
+      typeof data.all_panels_label === "string" && data.all_panels_label.trim()
+        ? data.all_panels_label.trim()
+        : "All panels",
+    unlisted: data.unlisted || null,
+    lightbox: data.lightbox || null,
+    faqs_heading:
+      typeof data.faqs_heading === "string" && data.faqs_heading.trim()
+        ? data.faqs_heading.trim()
+        : "Questions about alarm panels",
+    faqs: Array.isArray(data.faqs) ? data.faqs : [],
     total: globalIndex,
     brands,
   };

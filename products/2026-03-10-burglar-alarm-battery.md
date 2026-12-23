@@ -3,6 +3,7 @@ title: Burglar Alarm Battery
 subtitle: Burglar Alarm System Battery Replacement
 thumbnail: /images/pyronix-eaton-texecom-menvier-honeywell-visonic-scantronic.jpg
 price: From £4
+order: 2
 categories:
   - categories/servicing-and-repairs.md
 options: []
