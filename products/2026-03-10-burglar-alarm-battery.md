@@ -32,7 +32,7 @@ Burglar alarm systems rely on batteries to keep them working properly. Wired sys
 
 Whether it's the main alarm panel battery, an external siren battery or the smaller batteries inside wireless sensors, we can replace them.  We supply and fit alarm batteries for a wide range of makes and models of alarm system, including systems installed by other companies.
 
-### We stock batteries for many popular burglar alarm manufacturers, including Pyronix, Scantronic, Menvier, Visonic, Texecom, Veritas, Eaton, Cooper, Galaxy and Honeywell.
+## We stock batteries for many popular burglar alarm manufacturers, including Pyronix, Scantronic, Menvier, Visonic, Texecom, Veritas, Eaton, Cooper, Galaxy and Honeywell.
 
 - **Main alarm control panel batteries**
 - **External siren batteries**
@@ -60,6 +60,6 @@ There are a few common signs that a battery may be reaching the end of its life:
 - Your external siren is reporting a fault (flashing/beeping)
 - You cant stop the alarm siren from ringing
 
-## Not sure which battery you need? 
+## Not sure which battery you need?
 
 Some alarm systems have very little branding. If you're unsure, simply email us a photograph of your alarm keypad or control panel to [**Sales@MyAlarmSecurity.co.uk**](mailto:Sales@MyAlarmSecurity.co.uk) and we'll identify it. Take a look at our gallery of customer alarm system panels that we have worked on - maybe you will spot one that looks like yours.
