@@ -25,24 +25,24 @@ MyAlarm Security wasn't created in a boardroom. It was created around our family
 
 ## Why Choose MyAlarm Security?
 
--Honest advice  
--Transparent pricing  
--30 years experience  
--Personal service  
--No pushy sales  
--Respect for your property  
--Professional installations and repairs  
--Excellent customer service  
--Trusted by hundreds of homeowners and businesses
+- Honest advice
+- Transparent pricing
+- 30 years experience
+- Personal service
+- No pushy sales
+- Respect for your property
+- Professional installations and repairs
+- Excellent customer service
+- Trusted by hundreds of homeowners and businesses
 
 ## Our Promise
 
--If your alarm can be repaired, we'll repair it  
--If replacing it is the better option, we'll explan why  
--No jargon  
--No hidden costs  
--No pressure  
--Just honest advice so you can make the right decision for your home or business.
+- If your alarm can be repaired, we'll repair it
+- If replacing it is the better option, we'll explan why
+- No jargon
+- No hidden costs
+- No pressure
+- Just honest advice so you can make the right decision for your home or business.
 
 Our pricing is clear and consistent with no hidden charges or surprise extras. 
 
